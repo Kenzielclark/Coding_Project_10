@@ -1,6 +1,6 @@
 # Project 10: My Task Manager
 
-A Next.js 16 + React 19 + Tailwind CSS v4 task manager built for ISM 3232 Module 10.
+A Next.js 16 + React 19 + Tailwind CSS v4 task manager
 
 ## Setup
 
@@ -21,7 +21,4 @@ A Next.js 16 + React 19 + Tailwind CSS v4 task manager built for ISM 3232 Module
 - Tasks persist using `localStorage`.
 - Includes add, delete, toggle, filter, stats, and clear completed features.
 
-## AI usage log
 
-- Used GitHub Copilot to scaffold the new project and create the components.
-- Created a full client-side task manager with persistence and filter state.
